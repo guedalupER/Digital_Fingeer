@@ -1,0 +1,185 @@
+/* Base fondo*/
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    overflow-x: hidden;
+    background: linear-gradient(to bottom, #ffffff 0%, #f0f0f0 60%, #ffffff 80%, #777877 100%);
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+body .toast-success {
+  background-color: #535353 !important; /* gris */
+  color: #ffffff !important;
+  background-image: url('/DFA_IMGs/bien.png') !important;
+  background-size: 20px 20px;
+  background-repeat: no-repeat;
+  background-position: 15px center;
+  padding-left: 45px !important;
+}
+
+
+/*Titulos*/
+h1, h2 {
+  font-family: 'Georgia', serif;
+  text-shadow: 3px 3px 5px rgba(0, 0, 0, 0.7);
+}
+
+h1 {
+  font-size: 36px;
+  color: #dcdcdc;
+  margin: 0;
+}
+/*Encabezados de DFA*/
+.header {
+  background-color: #8B0000;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+}
+/*Encabezados de uatx*/
+.sub-header {
+  background-color: #4B0000;
+  color: #ffcc00;
+  text-align: center;
+  font-weight: bold;
+  font-family: 'Cinzel', serif;
+  font-size: 20px;
+  padding: 6px 0;
+  text-shadow: 1px 1px 2px black;
+}
+/*Contenedor*/
+.main-content {
+  text-align: center;
+  padding: 40px 20px;
+  position: relative;
+}
+/*imagen de logo*/
+.main-content img.logo {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  width: 80px;
+}
+/*imagen FCBIyT*/
+.main-content img.fcbiyt {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  width: 80px;
+}
+
+.main-content h2 {
+  font-size: 52px;
+  color: #ffcc00;
+  margin-top: 50px;
+}
+.logingarza {
+      position: absolute;
+      bottom: 10px;
+      left: 50%;
+      transform: translateX(-50%);
+      height: 10px;
+      opacity: 0.1;
+    }
+/*Imgen de QR (interfaz*/
+.qr-fingerprint {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 80px;
+  margin: 40px 0;
+}
+
+.qr-fingerprint img {
+  width: 170px;
+  height: auto;
+}
+/*infomracion*/
+.info-text {
+  font-size: 20px;
+  margin-bottom: 30px;
+  color: #391212;
+  font-family: 'Georgia', serif;
+}
+/*Botonoes*/
+.button {
+  background-color: #660000;
+  color: white;
+  padding: 14px 28px;
+  border: none;
+  border-radius: 10px;
+  font-size: 17px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+/*Boton activado*/
+.button:active {
+  background-color: #636363;
+}
+/*Garza activada atras al fondo de la interfaz*/
+.garza {
+  position: absolute;
+left: 80px; /* La empujamos más a la izquierda */
+bottom: -100px; /* Estaba en 30px, ahora está más abajo */
+left: 0;
+width: 560px;
+z-index: -1;
+}
+
+/*Garza en otra altura*/
+.garza1 {
+  position: absolute;
+left: 80px; /* La empujamos más a la izquierda */
+bottom: -30px; /* Estaba en 30px, ahora está más abajo */
+left: 0;
+width: 560px;
+z-index: -1;
+}
+
+
+
+/* Buttons */
+.button {
+    background-color: #660000;
+    color: white;
+    padding: 14px 28px;
+    border: none;
+    border-radius: 10px;
+    font-size: 17px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.button:hover {
+    background-color: #666;
+}
+
+.button:active {
+    background-color: #636363;
+}
+
+.button-group {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.toast-custom { 
+  top: 140px !important; /* no tapa el header */
+  right: 20px;
+  position: fixed;
+  z-index: 2000;
+}
+
+.toast-success {
+  background-color: #535353 !important;  /* fondo gris */
+  color: #ffffff !important;
+  background-image: url('/DFA_IMGs/bien.png') !important; /* ícono personalizado */
+  background-size: 20px 20px;
+  background-repeat: no-repeat;
+  background-position: 15px center;
+  padding-left: 45px !important; /* espacio para el ícono */
+}

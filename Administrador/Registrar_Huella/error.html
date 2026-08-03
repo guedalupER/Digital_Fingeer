@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="es">
+  
+  <link rel="stylesheet" href="/DFA/Codigos/styles.css" />
+  <style>
+
+
+  
+    .btn-intentar {
+      margin-top: 40px;
+      background-color: #660000;
+      color: white;
+      padding: 12px 30px;
+      font-size: 16px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .btn-intentar:hover {
+      background-color: #990000;
+    }
+  </style>
+<head>
+  <script>
+    // Redirigir al recargar
+    window.onbeforeunload = function() {
+      location.href = "registrar_huella.html";
+    };
+  </script>
+  <meta charset="UTF-8" />
+  <title>ERROR.</title>
+  <link rel="icon" type="image/jpeg" href="../../DFA_IMG/th.jfif" />
+
+  <link rel="stylesheet" href="../../css/styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Ultra&display=swap" rel="stylesheet">
+</head>
+<body style="
+  margin: 0;
+  font-family: 'Cinzel', serif;
+  background: linear-gradient(to bottom, #ffffff 0%, #ffffff 60%, #ffffff 80%, rgb(255, 8, 8) 100%);
+  text-align: center;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+">
+
+  <div class="sub-header"></div>
+  <div class="header">
+    <h1>Digital Finger Access</h1>
+  </div>
+  <div class="sub-header">
+    UATX
+  </div>
+
+  <div class="main-content">
+    <img src="../../DFA_IMG/escudo_uatx.png" alt="Escudo" class="logo" />
+    <img src="../../DFA_IMG/escudo2.png" alt="FCByT" class="fcbiyt" />
+
+
+  <div>
+   <h1 style="font-size: 50px;
+    font-family: 'Ultra', serif;
+    color: rgb(255, 8, 8);
+    margin-top: 20px;
+    text-shadow: 2px 2px 4px black;">
+ ERROR
+  </h1>
+  
+   <button class="btn-intentar" onclick="redirigir()">VOLVER A INTENTAR</button>
+
+  </div>
+
+</body>
+<script>
+    function redirigir() {
+      window.location.href = "registrar_huella.php"; // Redirige a index.html
+    }
+  </script>
+  
+</html>

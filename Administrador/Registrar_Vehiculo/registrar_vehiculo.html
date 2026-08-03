@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>DFA- Registro_Vehiculos</title>
+  <link rel="stylesheet" href="../../css/styles.css" />
+    <link rel="stylesheet" href="../../css/styles_Formularios.css" />
+  <link rel="icon" type="image/jpeg" href="../../DFA_IMG/logo.png" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Ultra&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Yinmar&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="sub-header"></div>
+  <div class="header">
+    <h1>Digital Finger Access V2</h1>
+  </div>
+  <div class="sub-header">UATX</div>
+  <div class="background-garza"></div>
+
+  <div class="main-content">
+    <img src="../../DFA_IMG/escudo_uatx.png" alt="Escudo" class="logo" />
+    <img src="../../DFA_IMG/escudo2.png" alt="FCByT" class="fcbiyt" />
+
+    <h2>Registrar Vehívulo</h2>
+
+    <!-- Formulario -->
+    <div class="form-box">
+      <form action="registrar_vehiculo.php" method="POST">
+        <div class="form-group">
+          <label for="matricula">Matrícula / Número de Empleado</label>
+          <input type="text" id="matricula" name="matricula" required>
+        </div>
+        <div class="form-group">
+          <label for="placa">Placa</label>
+          <input type="text" id="placa" name="placa" required>
+        </div>
+        <div class="form-group">
+          <label for="marca">Marca</label>
+          <input type="text" id="marca" name="marca">
+        </div>
+        <div class="form-group">
+          <label for="modelo">Modelo</label>
+          <input type="text" id="modelo" name="modelo">
+        </div>
+        <div class="button-group">
+          <button type="submit" class="button">Registrar Vehículo</button>
+          <button class="button" type="button" onclick="redirigir()">Cancelar</button>
+        </div>
+      </form>
+    </div>
+  </div>
+  <script>
+    function redirigir() {
+      window.location.href = "../menu.html";
+    }
+
+    
+  </script>
+
+  <script>
+  const params = new URLSearchParams(window.location.search);
+  const tipo = params.get("tipo");
+  const mensaje = params.get("mensaje");
+
+  if (tipo && mensaje) {
+    toastr.options = {
+      closeButton: true,
+      progressBar: true,
+      positionClass: "toast-custom",
+      timeOut: 5000,
+      showDuration: 300,
+      hideDuration: 1000,
+      showMethod: "fadeIn",
+      hideMethod: "fadeOut"
+    };
+
+    if (tipo === "success") {
+      toastr.success(mensaje);
+    } else if (tipo === "error") {
+      toastr.error(mensaje);
+    }
+
+    // Elimina los parámetros para evitar repetir mensaje al recargar
+    const cleanUrl = window.location.protocol + "//" + window.location.host + window.location.pathname;
+    window.history.replaceState({}, document.title, cleanUrl);
+  }
+</script>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.js"></script>
+  <script src="../js/alertas.js"></script>
+   <img src="../../DFA_IMG/garza1.png" alt="garzaform" class="garzaform" />
+</body>
+
+</html>
